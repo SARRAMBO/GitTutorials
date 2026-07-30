@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Black</key>
+	<string>Computer</string>
+	<key>BlackType</key>
+	<string>program</string>
+	<key>City</key>
+	<string>?</string>
+	<key>Country</key>
+	<string>?</string>
+	<key>Event</key>
+	<string>Casual Game</string>
+	<key>Holding</key>
+	<string>[NRPP] [BNPP]</string>
+	<key>MBCAlternateVoice</key>
+	<string>com.apple.speech.synthesis.voice.Victoria</string>
+	<key>MBCBoardAngle</key>
+	<real>60</real>
+	<key>MBCBoardSpin</key>
+	<real>180</real>
+	<key>MBCBoardStyle</key>
+	<string>Wood</string>
+	<key>MBCListenForMoves</key>
+	<true/>
+	<key>MBCMinSearchTime</key>
+	<integer>1</integer>
+	<key>MBCPieceStyle</key>
+	<string>Wood</string>
+	<key>MBCSearchTime</key>
+	<integer>1</integer>
+	<key>MBCShowGameLog</key>
+	<false/>
+	<key>MBCSpeakHumanMoves</key>
+	<false/>
+	<key>MBCSpeakMoves</key>
+	<true/>
+	<key>Moves</key>
+	<string>e2e4
+e7e5
+g1f3
+g8f6
+f3e5
+d7d6
+e5f3
+f6e4
+d1e2
+d8e7
+d2d3
+e4f6
+c1g5
+c8e6
+b1c3
+b8d7
+c3e4
+e8c8
+e2e3
+d6d5
+e4f6
+g7f6
+e3d4
+f6g5
+d4h8
+d7f6
+f3g5
+e6g4
+e1d2
+e7b4
+c2c3
+b4b2
+d2e3
+d5d4
+e3f4
+f8d6
+</string>
+	<key>Position</key>
+	<string>2kr3Q/ppp2p1p/3b1n2/6N1/3p1Kb1/2PP4/Pq3PPP/R4B1R w - - 2 19</string>
+	<key>Result</key>
+	<string>0-1</string>
+	<key>StartDate</key>
+	<string>2025.12.22</string>
+	<key>StartTime</key>
+	<string>17:00:12</string>
+	<key>Variant</key>
+	<string>normal</string>
+	<key>White</key>
+	<string>Sarthak Parija</string>
+	<key>WhiteType</key>
+	<string>human</string>
+</dict>
+</plist>
