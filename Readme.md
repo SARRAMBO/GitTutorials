@@ -84,7 +84,7 @@ f8d6
 	<string>17:00:12</string>
 	<key>Variant</key>
 	<string>normal</string>
-	<key>White</key>
+	<key>White</kdey>
 	<string>Sarthak Parija</string>
 	<key>WhiteType</key>
 	<string>human</string>
