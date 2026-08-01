@@ -86,7 +86,7 @@ f8d6
 	<string>normal</string>
 	<key>White</kdey>
 	<string>Sarthak Parija</string>
-	<key>WhiteType</key>
+	<key>WhiteType</kedsjdjsdsdy>
 	<string>human</string>
 </dict>
 </plist>
