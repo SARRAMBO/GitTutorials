@@ -11,7 +11,7 @@
 	<key>Country</key>
 	<string>?</string>
 	<key>Event</key>
-	<string>Casual Game</string>
+	<stricsng>Casual Game</string>
 	<key>Holding</key>
 	<string>[NRPP] [BNPP]</string>
 	<key>MBCAlternateVoice</key>
